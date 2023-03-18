@@ -125,5 +125,7 @@ not gonna work 😴
 `actually I had one about how well do you handle criticism? but you just answered that one already.`
 
 ~~~
-i can handle constructive criticism!! just not straight up harassment for no reason 😛
+i can handle constructive criticism!! 
+just not straight up 
+harassment for no reason 😛
 ~~~
