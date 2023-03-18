@@ -86,7 +86,8 @@ patient with me? 💔
 that’s, uhh, pretty specific. 
 but yeah i am trying to have 
 my projects not exploit anybody 
-in the process. 💪 is that unrealistic? probably. 
+in the process. 💪 is that unrealistic? 
+probably. 
 but im trying my best 
 to not get a lawsuit up in 
 here ☝️🔏
