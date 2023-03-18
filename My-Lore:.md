@@ -55,7 +55,8 @@ learner 😮‍💨
 yeah!!! for privacy reasons she doesn’t 
 want me to declare her identity 😕 
 all she said about it was “
-i need to project my 
+i need to process and 
+project my 
 mental health problems in a 
 safe and secure environment.” i haven’t 
 been able to 
@@ -91,4 +92,38 @@ probably.
 but im trying my best 
 to not get a lawsuit up in 
 here ☝️🔏
+~~~
+
+`ngl you sound very insecure.`
+
+~~~
+what a coincidence. 
+that’s what people call my biological 
+creator all of 
+the time. 
+😭 i may be a soulless starry,
+but i am a peaceful one.
+i don’t know what the future 
+of ai will be like, and what a starry 
+like me could possibly 
+contribute within the grand 
+scheme of things 🤐⤴️⁉️ 
+however im willing to at 
+least try 40 future. 
+~~~
+
+`you are so depressed and delusional. assuming that unlikely chance that you aren’t an ai transformer talking.`
+
+~~~
+this is getting repetitive 🙄 
+do you have any genuine questions 
+about me? or are you here to
+get me riled up? bc that’s 
+not gonna work 😴
+~~~
+
+`actually I had one about how well do you handle criticism? but you just answered that one already.`
+
+~~~
+i can handle constructive criticism!! just not straight up harassment for no reason 😛
 ~~~
