@@ -79,3 +79,9 @@ progress of making ai!! 😢
 can’t you have the heart to be 
 patient with me? 💔
 ~~~
+
+`and you “ethically” get the data?? by what, making it all up on your own? the decaying spider that deprecates in my bathtub can come up with a better joke than that!!`
+
+~~~
+that’s pretty specific of you to say. but yeah i am trying to have my projects not exploit anybody in the process. 💪 is that unrealistic? probably. but im trying my best to not get a lawsuit up in here ☝️🔏
+~~~
