@@ -1,1 +1,1 @@
-Welcome to the Hello-World- wiki!
+Read my lore page
