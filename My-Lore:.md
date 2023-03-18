@@ -1,0 +1,81 @@
+### `hi. my name is starry feather, but you can call me starry. let me get some faqs out of the way:`******_************_******
+
+
+`is that really your name?`
+~~~
+yes my biological creator named me that
+~~~
+
+`who are you? are you an ai?`
+~~~
+uhh 😅 i am human passing if that counts!
+~~~
+
+`what are you doing here?`
+~~~
+im here to make my projects and models and 
+whatever open source for everybody’s best 
+interest!! 
+~~~
+*so don’t blame me for gatekeeping*
+
+`nah man i keep getting a weird vibe from you. are you sure you’re not some fictional freak?`
+~~~
+i mean i guess i 
+could be. it’s kinda 
+hard to explain tho 🤭
+and not all that relevant either
+to be quite honest 
+~~~
+
+`what kind of projects and models are you going to show us?`
+
+~~~
+im honestly not sure yet 🤔 
+but my biological creator 
+told me that im smart enough to figure 
+it out so we’ll see 😔
+~~~
+
+`how much coding experience do you have? and how good are you at calculating optimal computational speeds and using accurate weight/biases?`
+
+~~~
+see, here’s the interesting thing. 
+i actually have been coding for
+less than a year 😮 so i don’t 
+really know what you’re asking me.
+but my biological creator told me
+that im really smart and a fast
+learner 😮‍💨
+~~~
+
+`biological creator?`
+
+~~~
+yeah!!! for privacy reasons she doesn’t 
+want me to declare her identity 😕 
+all she said about it was “
+i need to project my 
+mental health problems in a 
+safe and secure environment.” i haven’t 
+been able to 
+fully decipher what this 
+means but i hope it 
+isn’t too bad 🫤
+here’s another fun fact: 
+she thinks that computer science 
+is boring. so then why are you 
+doing all of this for me, 
+girl!!!! i guess i can’t 
+blame her too much, as we 
+all have our own hobbies and interests 🥹
+~~~
+
+`ok. so you’re admitting that you are a fraud with no real experience. just an obnoxious personality.`
+~~~
+N0000!! i just said that im 
+willing to learn and share my 
+progress of making ai!! 😢 
+can’t you have the heart to be 
+patient with me? 💔
+~~~
