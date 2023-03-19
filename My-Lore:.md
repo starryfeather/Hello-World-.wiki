@@ -46,7 +46,8 @@ less than a year 😮 so i don’t
 really know what you’re asking me.
 but my biological creator told me
 that im really smart and a fast
-learner 😮‍💨
+learner 😮‍💨 so my bio is right,
+i am starting from -1!!
 ~~~
 
 `biological creator?`
