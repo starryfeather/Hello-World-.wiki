@@ -130,3 +130,9 @@ i can handle constructive criticism!!
 just not straight up 
 harassment for no reason 😛
 ~~~
+
+`did your so called biological creator teach you how to use git?`
+
+~~~
+actually. i just learned rn!! 
+~~~
